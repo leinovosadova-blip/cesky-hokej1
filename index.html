@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Český hokej - historie, reprezentace a extraliga">
+<title>Český hokej v ČR</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+<div class="container">
+<a class="navbar-brand" href="#"><i class="fa-solid fa-hockey-puck"></i> Český hokej</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#historie">Historie</a></li>
+<li class="nav-item"><a class="nav-link" href="#reprezentace">Reprezentace</a></li>
+<li class="nav-item"><a class="nav-link" href="#extraliga">Extraliga</a></li>
+<li class="nav-item"><a class="nav-link" href="#kontakt">Kontakt</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<header class="hero text-center text-white d-flex align-items-center">
+<div class="container">
+<h1>Český hokej v České republice</h1>
+<p class="lead">Tradice, úspěchy a budoucnost národního sportu</p>
+</div>
+</header>
+
+<section id="historie" class="container my-5">
+<h2 class="text-center mb-4">Historie českého hokeje</h2>
+<p>
+Lední hokej patří mezi nejúspěšnější sporty v České republice. Největší úspěch přišel na ZOH 1998 v Naganu.
+</p>
+</section>
+
+<section id="reprezentace" class="bg-light py-5">
+<div class="container">
+<h2 class="text-center mb-4">Česká reprezentace</h2>
+<div class="row">
+<div class="col-md-4 text-center">
+<i class="fa-solid fa-trophy fa-3x text-danger"></i>
+<h4>Mistrovství světa</h4>
+<p>Český tým získal mnoho titulů mistrů světa.</p>
+</div>
+
+<div class="col-md-4 text-center">
+<i class="fa-solid fa-medal fa-3x text-danger"></i>
+<h4>Olympijské hry</h4>
+<p>Zlatá medaile z roku 1998 patří mezi největší úspěchy.</p>
+</div>
+
+<div class="col-md-4 text-center">
+<i class="fa-solid fa-users fa-3x text-danger"></i>
+<h4>Legenda týmu</h4>
+<p>Jaromír Jágr, Dominik Hašek a další.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="extraliga" class="container my-5">
+<h2 class="text-center mb-4">Tipsport Extraliga</h2>
+<p>
+Nejvyšší česká soutěž sdružuje nejlepší kluby v zemi.
+</p>
+</section>
+<section id="extraliga">
+<h2>Extraliga</h2>
+
+<article>
+<h3>HC Sparta Praha</h3>
+<p><a href="https://www.hcsparta.cz" target="_blank" rel="noopener">Oficiální web</a></p>
+</article>
+
+<article>
+<h3>HC Kometa Brno</h3>
+<p><a href="https://www.hc-kometa.cz" target="_blank" rel="noopener">Oficiální web</a></p>
+</article>
+
+<article>
+<h3>HC Oceláři Třinec</h3>
+<p><a href="https://www.hcocelari.cz" target="_blank" rel="noopener">Oficiální web</a></p>
+
+
+<section id="kontakt" class="bg-danger text-white py-5">
+<div class="container">
+<h2 class="text-center mb-4">Kontakt</h2>
+<form>
+<div class="mb-3">
+<label for="jmeno" class="form-label">Jméno</label>
+<input type="text" class="form-control" id="jmeno" required>
+</div>
+
+<div class="mb-3">
+<label for="email" class="form-label">Email</label>
+<input type="email" class="form-control" id="email" required>
+</div>
+
+<div class="mb-3">
+<label for="zprava" class="form-label">Zpráva</label>
+<textarea class="form-control" id="zprava" rows="3" required></textarea>
+</div>
+
+<button type="submit" class="btn btn-light">Odeslat</button>
+</form>
+</div>
+</section>
+
+<footer class="text-center py-3 bg-dark text-white">
+<p>&copy; 2026 Český hokej</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
